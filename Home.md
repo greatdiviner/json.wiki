@@ -1,5 +1,5 @@
-# Serialize json_value to string:
+# Serialize from json_value to string:
 std::wstring str= json::json_value::to_string(val);
 
-# Deserialize string to json_value:
+# Deserialize from string to json_value:
 json::json_value val = json::json_value::from_string(str);
